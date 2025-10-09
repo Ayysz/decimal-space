@@ -1,0 +1,12 @@
+[
+        { "pertanyaan": "1/2 = ?", "opsi": [0.1, 0.5, 0.2], "jawaban_benar": 0.5 },
+        { "pertanyaan": "1/4 = ?", "opsi": [0.4, 0.25, 0.5], "jawaban_benar": 0.25 },
+        { "pertanyaan": "3/4 = ?", "opsi": [0.34, 0.75, 0.3], "jawaban_benar": 0.75 },
+        { "pertanyaan": "1/10 = ?", "opsi": [0.01, 0.1, 1.0], "jawaban_benar": 0.1 },
+        { "pertanyaan": "2/10 = ?", "opsi": [0.02, 0.2, 2.0], "jawaban_benar": 0.2 },
+        { "pertanyaan": "5/10 = ?", "opsi": [0.05, 0.5, 5.0], "jawaban_benar": 0.5 },
+        { "pertanyaan": "7/10 = ?", "opsi": [0.7, 0.07, 7.0], "jawaban_benar": 0.7 },
+        { "pertanyaan": "8/10 = ?", "opsi": [0.08, 0.8, 8.0], "jawaban_benar": 0.8 },
+        { "pertanyaan": "9/10 = ?", "opsi": [0.09, 0.9, 9.0], "jawaban_benar": 0.9 },
+        { "pertanyaan": "6/10 = ?", "opsi": [0.06, 0.6, 6.0], "jawaban_benar": 0.6 }
+]
