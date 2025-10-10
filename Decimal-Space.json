@@ -1,5 +1,5 @@
 {
-  "firstLayout": "Level3",
+  "firstLayout": "Home",
   "gdVersion": {
     "build": 242,
     "major": 5,
@@ -366,7 +366,7 @@
       {
         "file": "Crimson3.png",
         "kind": "image",
-        "metadata": "",
+        "metadata": "{\"localFilePath\":\"Crimson3.png\",\"extension\":\".png\"}",
         "name": "Crimson3.png",
         "smoothed": true,
         "userAdded": false
@@ -886,6 +886,46 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "Aura",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Azure_PH.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Azure_PH.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../../../Downloads/PT.SOLU Project/Decimal Space/Plane_PlaceHolder/Aura_PH.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "..\\..\\..\\Downloads\\PT.SOLU Project\\Decimal Space\\Plane_PlaceHolder\\Aura_PH.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../../../Downloads/PT.SOLU Project/Decimal Space/Plane_PlaceHolder/Azure_PH.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "..\\..\\..\\Downloads\\PT.SOLU Project\\Decimal Space\\Plane_PlaceHolder\\Azure_PH.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../../../Downloads/PT.SOLU Project/Decimal Space/Plane_PlaceHolder/CRIMSON.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "..\\..\\..\\Downloads\\PT.SOLU Project\\Decimal Space\\Plane_PlaceHolder\\CRIMSON.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../../../Downloads/PT.SOLU Project/Decimal Space/Plane_PlaceHolder/NEBULA.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "..\\..\\..\\Downloads\\PT.SOLU Project\\Decimal Space\\Plane_PlaceHolder\\NEBULA.png",
         "smoothed": true,
         "userAdded": false
       }
@@ -1816,7 +1856,7 @@
       ],
       "animations": [
         {
-          "name": "Nebula",
+          "name": "NebulaPlane",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -1864,7 +1904,7 @@
           ]
         },
         {
-          "name": "Crimson",
+          "name": "CrimsonPlane",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -1913,7 +1953,7 @@
           ]
         },
         {
-          "name": "Azure",
+          "name": "AzurePlane",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -1962,7 +2002,7 @@
           ]
         },
         {
-          "name": "Aura",
+          "name": "AuraPlane",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -4130,6 +4170,11 @@
       "name": "AuraUsed",
       "type": "boolean",
       "value": false
+    },
+    {
+      "name": "Level",
+      "type": "number",
+      "value": 1
     }
   ],
   "layouts": [
@@ -8398,7 +8443,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.49508400737488956,
+        "zoomFactor": 0.41943397827590684,
         "windowMask": false
       },
       "objectsGroups": [
@@ -8755,7 +8800,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "CRIMSON.png",
+                      "image": "CRIMSON2.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -8836,7 +8881,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "AZURE.png",
+                      "image": "Azure_PH.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -8908,7 +8953,7 @@
           ],
           "animations": [
             {
-              "name": "",
+              "name": "Aura_PH",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -8917,7 +8962,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "AURA.png",
+                      "image": "..\\..\\..\\Downloads\\PT.SOLU Project\\Decimal Space\\Plane_PlaceHolder\\Aura_PH.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -9090,11 +9135,12 @@
           ],
           "animations": [
             {
-              "name": "",
+              "name": "Crimson3",
               "useMultipleDirections": false,
               "directions": [
                 {
                   "looping": false,
+                  "metadata": "{\"pskl\":{}}",
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
@@ -9116,11 +9162,11 @@
                         [
                           {
                             "x": 1,
-                            "y": 1
+                            "y": 2
                           },
                           {
                             "x": 219,
-                            "y": 1
+                            "y": 2
                           },
                           {
                             "x": 219,
@@ -9477,19 +9523,32 @@
                   ]
                 }
               ],
-              "actions": [
+              "actions": [],
+              "events": [
                 {
-                  "type": {
-                    "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
-                  },
-                  "parameters": [
-                    "Plane_Phs",
-                    "Tween",
-                    "\"UP\"",
-                    "Plane_Phs.Y() - 579.5",
-                    "\"easeOutQuint\"",
-                    "3",
-                    ""
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Plane_Phs",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+                      },
+                      "parameters": [
+                        "Plane_Phs",
+                        "Tween",
+                        "\"UP\"",
+                        "Plane_Phs.Y() - 579.5",
+                        "\"easeOutQuint\"",
+                        "3",
+                        ""
+                      ]
+                    }
                   ]
                 }
               ]
@@ -10210,6 +10269,16 @@
           "name": "Transition",
           "type": "boolean",
           "value": false
+        },
+        {
+          "name": "TransitionTo",
+          "type": "string",
+          "value": "0"
+        },
+        {
+          "name": "Temp",
+          "type": "number",
+          "value": 0
         }
       ],
       "instances": [
@@ -10816,6 +10885,17 @@
           "actions": [
             {
               "type": {
+                "value": "ReadNumberFromStorage"
+              },
+              "parameters": [
+                "\"Main\"",
+                "\"Level\"",
+                "",
+                "Temp"
+              ]
+            },
+            {
+              "type": {
                 "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
               },
               "parameters": [
@@ -10835,6 +10915,43 @@
               "parameters": [
                 "Trans_Sprite",
                 "\"Transition\""
+              ]
+            },
+            {
+              "type": {
+                "value": "PrioritizeLoadingOfScene"
+              },
+              "parameters": [
+                "",
+                "\"Level1\""
+              ]
+            },
+            {
+              "type": {
+                "value": "PrioritizeLoadingOfScene"
+              },
+              "parameters": [
+                "",
+                "\"Level2\""
+              ]
+            },
+            {
+              "type": {
+                "value": "PrioritizeLoadingOfScene"
+              },
+              "parameters": [
+                "",
+                "\"Level3\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "TransitionTo",
+                "=",
+                "\"0\""
               ]
             }
           ]
@@ -10871,6 +10988,70 @@
               ]
             }
           ]
+        },
+        {
+          "colorB": 194,
+          "colorG": 227,
+          "colorR": 80,
+          "creationTime": 0,
+          "name": "Saver",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temp",
+                    ">=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Lock2",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temp",
+                    ">=",
+                    "3"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Lock3",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
         },
         {
           "colorB": 224,
@@ -11016,13 +11197,51 @@
               "actions": [
                 {
                   "type": {
-                    "value": "PrioritizeLoadingOfScene"
+                    "value": "SetBooleanVariable"
                   },
                   "parameters": [
-                    "",
-                    "\"Level1\""
+                    "Transition",
+                    "True",
+                    ""
                   ]
                 },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TransitionTo",
+                    "=",
+                    "\"Level1\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "ButtonStates::ButtonFSM::IsClicked"
+                  },
+                  "parameters": [
+                    "Lv2_Icon",
+                    "ButtonFSM",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temp",
+                    ">=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
                 {
                   "type": {
                     "value": "SetBooleanVariable"
@@ -11031,6 +11250,63 @@
                     "Transition",
                     "True",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TransitionTo",
+                    "=",
+                    "\"Level2\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "ButtonStates::ButtonFSM::IsClicked"
+                  },
+                  "parameters": [
+                    "Lv3_Icon",
+                    "ButtonFSM",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temp",
+                    ">=",
+                    "3"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Transition",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "TransitionTo",
+                    "=",
+                    "\"Level3\""
                   ]
                 }
               ]
@@ -11051,25 +11327,16 @@
                 },
                 {
                   "type": {
-                    "value": "AreSceneAssetsLoaded"
+                    "value": "StringVariable"
                   },
                   "parameters": [
-                    "",
-                    "\"Level1\""
+                    "TransitionTo",
+                    "!=",
+                    "\"0\""
                   ]
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "Scene"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Level1\"",
-                    ""
-                  ]
-                },
                 {
                   "type": {
                     "value": "SetBooleanVariable"
@@ -11077,6 +11344,16 @@
                   "parameters": [
                     "Transition",
                     "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "TransitionTo",
                     ""
                   ]
                 }
@@ -11346,7 +11623,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.47893418845352564,
+        "zoomFactor": 0.3925161175488232,
         "windowMask": false
       },
       "objectsGroups": [],
@@ -12026,7 +12303,7 @@
                         "Plane_GP",
                         "Animation",
                         "=",
-                        "\"Nebula\""
+                        "\"NebulaPlane\""
                       ]
                     }
                   ]
@@ -12054,7 +12331,7 @@
                         "Plane_GP",
                         "Animation",
                         "=",
-                        "\"Crimson\""
+                        "\"CrimsonPlane\""
                       ]
                     }
                   ]
@@ -12082,7 +12359,7 @@
                         "Plane_GP",
                         "Animation",
                         "=",
-                        "\"Azure\""
+                        "\"AzurePlane\""
                       ]
                     }
                   ]
@@ -12110,7 +12387,7 @@
                         "Plane_GP",
                         "Animation",
                         "=",
-                        "\"Aura\""
+                        "\"AuraPlane\""
                       ]
                     }
                   ]
@@ -13395,9 +13672,49 @@
                                 "ButtonFSM",
                                 ""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "<=",
+                                "1"
+                              ]
                             }
                           ],
                           "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "EcrireFichierExp"
+                              },
+                              "parameters": [
+                                "\"Main\"",
+                                "\"Level\"",
+                                "Level"
+                              ]
+                            },
                             {
                               "type": {
                                 "value": "SetStringVariable"
@@ -13432,9 +13749,49 @@
                                 "ButtonFSM",
                                 ""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "<=",
+                                "1"
+                              ]
                             }
                           ],
                           "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "EcrireFichierExp"
+                              },
+                              "parameters": [
+                                "\"Main\"",
+                                "\"Level\"",
+                                "Level"
+                              ]
+                            },
                             {
                               "type": {
                                 "value": "SetStringVariable"
@@ -14922,6 +15279,132 @@
                 "no"
               ]
             }
+          ],
+          "events": [
+            {
+              "colorB": 151,
+              "colorG": 0,
+              "colorR": 80,
+              "creationTime": 0,
+              "name": "Skins Check",
+              "source": "",
+              "type": "BuiltinCommonInstructions::Group",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "NebulaUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"NebulaPlane\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "CrimsonUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"CrimsonPlane\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "AzureUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"AzurePlane\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "AuraUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"AuraPlane\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            }
           ]
         },
         {
@@ -16199,9 +16682,49 @@
                                 "ButtonFSM",
                                 ""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "<=",
+                                "2"
+                              ]
                             }
                           ],
                           "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "EcrireFichierExp"
+                              },
+                              "parameters": [
+                                "\"Main\"",
+                                "\"Level\"",
+                                "Level"
+                              ]
+                            },
                             {
                               "type": {
                                 "value": "SetStringVariable"
@@ -16236,9 +16759,49 @@
                                 "ButtonFSM",
                                 ""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "<=",
+                                "2"
+                              ]
                             }
                           ],
                           "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "EcrireFichierExp"
+                              },
+                              "parameters": [
+                                "\"Main\"",
+                                "\"Level\"",
+                                "Level"
+                              ]
+                            },
                             {
                               "type": {
                                 "value": "SetStringVariable"
@@ -17730,6 +18293,132 @@
                 "no"
               ]
             }
+          ],
+          "events": [
+            {
+              "colorB": 151,
+              "colorG": 0,
+              "colorR": 80,
+              "creationTime": 0,
+              "name": "Skins Check",
+              "source": "",
+              "type": "BuiltinCommonInstructions::Group",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "NebulaUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"NebulaPlane\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "CrimsonUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"CrimsonPlane\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "AzureUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"AzurePlane\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "AuraUsed",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Plane_GP",
+                        "Animation",
+                        "=",
+                        "\"AuraPlane\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            }
           ]
         },
         {
@@ -19029,6 +19718,16 @@
                                 "\"Loading Scene\"",
                                 ""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
+                              ]
                             }
                           ]
                         },
@@ -19065,6 +19764,16 @@
                                 "",
                                 "\"Loading Scene\"",
                                 ""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
                               ]
                             }
                           ]
