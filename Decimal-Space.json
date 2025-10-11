@@ -4175,6 +4175,11 @@
       "name": "Level",
       "type": "number",
       "value": 1
+    },
+    {
+      "name": "temp",
+      "type": "number",
+      "value": 0
     }
   ],
   "layouts": [
@@ -8443,7 +8448,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.41943397827590684,
+        "zoomFactor": 0.4335774304702383,
         "windowMask": false
       },
       "objectsGroups": [
@@ -8669,7 +8674,7 @@
           "name": "BG",
           "persistentUuid": "028ce4f5-ac5f-433d-a6a7-29799743e335",
           "width": 0,
-          "x": 0,
+          "x": 1,
           "y": 0,
           "zOrder": 1,
           "numberProperties": [],
@@ -9420,19 +9425,31 @@
               ]
             }
           ],
-          "actions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "ReadNumberFromStorage"
+              },
+              "parameters": [
+                "\"Main\"",
+                "\"Level\"",
+                "",
+                "temp"
+              ]
+            }
+          ],
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanVariable"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "IsCrimsonUnlocked",
-                    "True",
-                    ""
+                    "temp",
+                    ">=",
+                    "2"
                   ]
                 }
               ],
@@ -9453,12 +9470,12 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanVariable"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "IsAzureUnlocked",
-                    "True",
-                    ""
+                    "temp",
+                    ">=",
+                    "3"
                   ]
                 }
               ],
@@ -9479,12 +9496,12 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanVariable"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "IsAuraUnlocked",
-                    "True",
-                    ""
+                    "temp",
+                    ">=",
+                    "4"
                   ]
                 }
               ],
@@ -9745,12 +9762,13 @@
                     },
                     {
                       "type": {
-                        "value": "BooleanVariable"
+                        "inverted": true,
+                        "value": "NumberVariable"
                       },
                       "parameters": [
-                        "IsCrimsonUnlocked",
-                        "False",
-                        ""
+                        "temp",
+                        ">=",
+                        "2"
                       ]
                     }
                   ],
@@ -9788,12 +9806,13 @@
                     },
                     {
                       "type": {
-                        "value": "BooleanVariable"
+                        "inverted": true,
+                        "value": "NumberVariable"
                       },
                       "parameters": [
-                        "IsAzureUnlocked",
-                        "False",
-                        ""
+                        "temp",
+                        ">=",
+                        "3"
                       ]
                     }
                   ],
@@ -9831,12 +9850,13 @@
                     },
                     {
                       "type": {
-                        "value": "BooleanVariable"
+                        "inverted": true,
+                        "value": "NumberVariable"
                       },
                       "parameters": [
-                        "IsAuraUnlocked",
-                        "False",
-                        ""
+                        "temp",
+                        ">=",
+                        "4"
                       ]
                     }
                   ],
@@ -9943,6 +9963,16 @@
                     "ButtonFSM",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "temp",
+                    ">=",
+                    "2"
+                  ]
                 }
               ],
               "actions": [
@@ -10000,6 +10030,16 @@
                     "ButtonFSM",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "temp",
+                    ">=",
+                    "3"
+                  ]
                 }
               ],
               "actions": [
@@ -10056,6 +10096,16 @@
                     "Aura",
                     "ButtonFSM",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "temp",
+                    ">=",
+                    "4"
                   ]
                 }
               ],
@@ -10274,11 +10324,6 @@
           "name": "TransitionTo",
           "type": "string",
           "value": "0"
-        },
-        {
-          "name": "Temp",
-          "type": "number",
-          "value": 0
         }
       ],
       "instances": [
@@ -10891,7 +10936,7 @@
                 "\"Main\"",
                 "\"Level\"",
                 "",
-                "Temp"
+                "temp"
               ]
             },
             {
@@ -11006,7 +11051,7 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temp",
+                    "temp",
                     ">=",
                     "2"
                   ]
@@ -11032,7 +11077,7 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temp",
+                    "temp",
                     ">=",
                     "3"
                   ]
@@ -11235,7 +11280,7 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temp",
+                    "temp",
                     ">=",
                     "2"
                   ]
@@ -11282,7 +11327,7 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temp",
+                    "temp",
                     ">=",
                     "3"
                   ]
@@ -19696,9 +19741,49 @@
                                 "ButtonFSM",
                                 ""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "<=",
+                                "2"
+                              ]
                             }
                           ],
                           "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "EcrireFichierExp"
+                              },
+                              "parameters": [
+                                "\"Main\"",
+                                "\"Level\"",
+                                "Level"
+                              ]
+                            },
                             {
                               "type": {
                                 "value": "SetStringVariable"
@@ -19718,16 +19803,6 @@
                                 "\"Loading Scene\"",
                                 ""
                               ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Step",
-                                "=",
-                                "0"
-                              ]
                             }
                           ]
                         },
@@ -19743,9 +19818,49 @@
                                 "ButtonFSM",
                                 ""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "<=",
+                                "2"
+                              ]
                             }
                           ],
                           "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Step",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Level",
+                                "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "EcrireFichierExp"
+                              },
+                              "parameters": [
+                                "\"Main\"",
+                                "\"Level\"",
+                                "Level"
+                              ]
+                            },
                             {
                               "type": {
                                 "value": "SetStringVariable"
@@ -19764,16 +19879,6 @@
                                 "",
                                 "\"Loading Scene\"",
                                 ""
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Step",
-                                "=",
-                                "0"
                               ]
                             }
                           ]
